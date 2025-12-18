@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xml>
+<Context>
+   <Resource name="jdbc/dbcp" auth="Container"
+       type="javax.sql.DataSource" 
+       username="ltanner" password="Mail9-Catch"
+       driverClassName="org.postgresql.Driver"
+       url="jdbc:postgresql://xpgdev1.nfis.org:5432/sandbox" 
+       maxActive="15"    /> 
+	<parameter>
+		<name>removeAbandoned</name>
+		<value>true</value>
+	</parameter>
+	<parameter>
+		<name>removeAbandonedTimeout</name>
+		<value>60</value>
+	</parameter>
+	<parameter>
+		<name>logAbandoned</name>
+		<value>true</value>
+	</parameter>
+   
+</Context>
